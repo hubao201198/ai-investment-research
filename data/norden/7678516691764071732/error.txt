@@ -1,0 +1,1 @@
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
