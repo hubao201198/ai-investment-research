@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:49:41+08:00",
+  "updated_at": "2026-12-24T11:09:44+08:00",
   "mode": "seed-ssr-smoke",
   "videos": [
     {
@@ -9,7 +9,7 @@
       "share_url": "https://www.iesdouyin.com/share/video/7679312806105156916/",
       "status": "error",
       "media_url": "https://aweme.snssdk.com/aweme/v1/play/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0200fg10000da96asfog65q946sioh0",
-      "updated_at": "2026-12-24T06:49:29+08:00"
+      "updated_at": "2026-12-24T11:09:18+08:00"
     },
     {
       "video_id": "7678516691764071732",
@@ -18,7 +18,7 @@
       "share_url": "https://www.iesdouyin.com/share/video/7678516691764071732/",
       "status": "error",
       "media_url": "https://aweme.snssdk.com/aweme/v1/play/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0200fg10000da7p0k7og65h1unvee5g",
-      "updated_at": "2026-12-24T06:49:35+08:00"
+      "updated_at": "2026-12-24T11:09:21+08:00"
     },
     {
       "video_id": "7678180835652029730",
@@ -27,7 +27,7 @@
       "share_url": "https://www.iesdouyin.com/share/video/7678180835652029730/",
       "status": "error",
       "media_url": "https://aweme.snssdk.com/aweme/v1/play/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0300fg10000da75u5nog65k7ku5vol0",
-      "updated_at": "2026-12-24T06:49:38+08:00"
+      "updated_at": "2026-12-24T11:09:35+08:00"
     },
     {
       "video_id": "7677804082693672242",
@@ -36,7 +36,7 @@
       "share_url": "https://www.iesdouyin.com/share/video/7677804082693672242/",
       "status": "error",
       "media_url": "https://aweme.snssdk.com/aweme/v1/play/?video_id=v0300fg10000da6gjf7og65ha1mcikgg&ratio=720p&line=0",
-      "updated_at": "2026-12-24T06:49:41+08:00"
+      "updated_at": "2026-12-24T11:09:44+08:00"
     }
   ]
 }
